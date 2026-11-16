@@ -1,14 +1,9 @@
-<!--
-  Profile README for github.com/PrataapMS
-  Placeholders to fill in are marked with TODO. Search for "TODO" to find them all.
--->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:a3e635&height=200&section=header&text=Prataap%20M.S&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Data%20%E2%80%A2%20Full%20Stack%20%E2%80%A2%20AI&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Prataap M.S, Software Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:a3e635&height=200&section=header&text=Prataap%20M.S&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Senior%20%2F%20Lead%20Software%20Engineer&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="Prataap M.S, Senior / Lead Software Engineer" />
 
 <a href="https://github.com/PrataapMS">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=A3E635&center=true&vCenter=true&width=640&lines=%24+whoami+%E2%86%92+builder+of+offline-first+apps;Big+Data+%E2%80%A2+Data+Engineering+%E2%80%A2+ML;TypeScript+%E2%80%A2+React+%2F+Preact+%E2%80%A2+PWAs;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Python+%E2%80%A2+Django;Shipping+LLM-powered+tools+that+show+their+working" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=A3E635&center=true&vCenter=true&width=680&lines=Full+stack+%E2%80%A2+Backend+%E2%80%A2+Data+systems+%E2%80%A2+AI;Building+software+that+shows+its+working;Now+shipping%3A+Dip+Lab+%E2%80%A2+Reckon+%E2%80%A2+Bhook;Seeded%2C+tested%2C+offline-first+by+default" alt="Full stack, backend, data systems, AI" />
 </a>
 
 <br/>
@@ -16,41 +11,33 @@
 <a href="https://www.linkedin.com/in/prataapms"><img src="https://img.shields.io/badge/LinkedIn-prataapms-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://x.com/prataapms"><img src="https://img.shields.io/badge/X-@prataapms-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" /></a>
 <a href="https://prataap.github.io"><img src="https://img.shields.io/badge/Blog-prataap.github.io-a3e635?style=for-the-badge&logo=githubpages&logoColor=black" alt="Blog" /></a>
-<a href="mailto:TODO-your-email@example.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<br/>
-<a href="https://medium.com/@TODO"><img src="https://img.shields.io/badge/Medium-TODO-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
-<a href="https://dev.to/TODO"><img src="https://img.shields.io/badge/dev.to-TODO-0A0A0A?style=flat-square&logo=devdotto&logoColor=white" alt="dev.to" /></a>
-<a href="https://stackoverflow.com/users/TODO"><img src="https://img.shields.io/badge/Stack%20Overflow-TODO-F58025?style=flat-square&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
-<a href="https://leetcode.com/u/TODO"><img src="https://img.shields.io/badge/LeetCode-TODO-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-<a href="https://www.kaggle.com/TODO"><img src="https://img.shields.io/badge/Kaggle-TODO-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
-<a href="https://www.credly.com/users/TODO"><img src="https://img.shields.io/badge/Credly-certifications-FF6B00?style=flat-square&logo=credly&logoColor=white" alt="Credly" /></a>
-<a href="https://www.facebook.com/prataapms"><img src="https://img.shields.io/badge/Facebook-prataapms-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/%F0%9F%93%8D-Bangalore%2C%20India-1e293b?style=flat-square" alt="Location: Bangalore, India" />
+<img src="https://img.shields.io/badge/%F0%9F%93%8D-Bangalore%2C%20India-1e293b?style=flat-square" alt="Bangalore, India" />
 <img src="https://img.shields.io/badge/%F0%9F%8E%93-MTech%20CS%20(Big%20Data)-1e293b?style=flat-square" alt="MTech Computer Science, Big Data" />
-<img src="https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F-Coding%20on%20GitHub%20since%202016-1e293b?style=flat-square" alt="On GitHub since 2016" />
-<img src="https://img.shields.io/badge/%E2%9C%85-Open%20to%20opportunities-a3e635?style=flat-square&labelColor=1e293b" alt="Open to opportunities" />
+<img src="https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F-Building%20since%202016-1e293b?style=flat-square" alt="Building since 2016" />
 <img src="https://komarev.com/ghpvc/?username=PrataapMS&style=flat-square&color=a3e635&label=profile+views" alt="Profile views" />
 
 </div>
 
 ---
 
-## ⚡ TL;DR (for recruiters)
+## 👋 Hi, I'm Prataap
 
-| | |
-|---|---|
-| **Role** | Software Engineer: data platforms, full-stack web, applied AI <!-- TODO: exact title, e.g. "Senior Software Engineer" --> |
-| **Currently** | TODO: Role @ Company (or "Consultant, open to new roles") |
-| **Experience** | TODO: N+ years · started shipping code in 2016 |
-| **Education** | MTech, Computer Science (Big Data) <!-- TODO: university, year --> |
-| **Core stack** | TypeScript · React/Preact · Java · Spring Boot · Python · Django · SQL · dbt |
-| **Data** | Hadoop MapReduce · Presto · Druid · dbt · Terraform (HCL) · PostgreSQL |
-| **Strengths** | Offline-first PWAs · deterministic simulations · test-heavy engineering · CI/CD and supply-chain hygiene |
-| **Location / Mode** | Bangalore, India · TODO: remote / hybrid / relocate |
-| **Résumé** | [📄 Download CV](TODO-link-to-your-cv.pdf) · [🔗 LinkedIn](https://www.linkedin.com/in/prataapms) |
+I'm a senior software engineer who works across the whole stack: the interfaces people touch, the backend services behind them, and the data systems that make them worth using. These days that includes AI, used with care: grounded in sources, honest about uncertainty, and measured against reality.
+
+I like software that **teaches**, **explains itself** and **respects the people using it**. My side projects tend to follow that thread: a market simulator that rewards patience over luck, a forecaster that publishes its own scorecard, and a food app that reads the reviews so you don't have to.
+
+---
+
+## 🔭 What I'm working on
+
+| | Project | Where it's at |
+|---|---|---|
+| 📉 | [**Dip Lab**](https://github.com/PrataapMS/dip-lab) | Market engine, trading, events, debriefs, margin, shorts, replay-a-moment and XP all shipped. Now: saves, settings and offline polish. |
+| 🎯 | [**Reckon**](https://github.com/PrataapMS/reckon) | Daily brief, reveals, World Pulse, scoreboard, Telegram and Web Push built and verified on a fake clock. Next phases in active development. |
+| 🍛 | [**Bhook**](https://github.com/PrataapMS/bhook) | Craving search, review-ranked results, dish picks and on-demand menus built. In active development. |
 
 ---
 
@@ -58,33 +45,65 @@
 
 ```ts
 const prataap = {
-  name: "Prataap M.S",
-  location: "Bangalore, India 🇮🇳",
+  title: "Senior / Lead Software Engineer",
+  focus: ["Full stack", "Backend", "Data systems", "AI"],
+  based: "Bangalore, India 🇮🇳",
   education: { degree: "MTech", field: "Computer Science", specialisation: "Big Data" },
-  roles: ["Software Engineer", "Data Engineer", "Full-stack Developer"],
 
   languages: {
     daily:  ["TypeScript", "Python", "SQL"],
     strong: ["Java", "JavaScript", "Bash"],
     dabble: ["Scala", "HCL"],
   },
-  craft: [
-    "offline-first, installable PWAs",
-    "seeded, reproducible simulations",
-    "data pipelines & analytics engineering",
-    "LLM features that cite their sources",
+  enjoys: [
+    "designing systems end to end, from schema to screen",
+    "turning messy data into something people can trust",
+    "offline-first apps that work on a plane",
+    "simulations you can replay to the exact same result",
+    "AI features that cite their sources",
   ],
-  principles: [
-    "tests before trust",           // determinism + coverage gates in CI
-    "ship small, commit clean",     // one logical change per commit
-    "privacy by default",           // local-first, no accounts unless needed
-    "pin your dependencies",        // SHA-pinned actions, Dependabot, CodeQL
+  believes: [
+    "clear beats clever",
+    "tests are how you earn confidence",
+    "small commits, kind reviews",
+    "leave every codebase (and team) better than you found it",
   ],
-  currentlyBuilding: ["Dip Lab", "Reckon", "Bhook"],
-  askMeAbout: ["#Analytics", "#ML", "#Java", "#Python", "#Linux", "#SpringBoot", "#React"],
-  funFact: "I teach the stock market with a game that never touches real money.",
+  askMeAbout: ["system design", "data pipelines", "Spring Boot", "React", "ML", "Linux"],
 } as const;
 ```
+
+---
+
+## 🧰 How I build
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🎲 Determinism first**<br/>
+Every simulation is seeded. Tests prove the same seed builds the same world, so bugs reproduce and results can be trusted.
+
+**✅ Confidence, not ceremony**<br/>
+Lint, strict types, coverage gates, size budgets and end-to-end smoke tests run on every push, so shipping is boring in the best way.
+
+**🔐 Secure by habit**<br/>
+SHA-pinned actions, Dependabot, CodeQL, secret scanning, protected branches and release tags.
+
+</td>
+<td width="50%" valign="top">
+
+**🧩 Small, reviewable steps**<br/>
+One logical change per commit, issue-driven roadmaps, specs written before code.
+
+**🛡️ Privacy by default**<br/>
+Local-first storage, no accounts unless they are needed, no network calls the user didn't ask for.
+
+**🧠 AI with receipts**<br/>
+Model output is grounded in real sources, shows where it came from, and gets scored against what actually happened.
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -117,7 +136,7 @@ const prataap = {
 </div>
 
 <details>
-<summary><b>🔬 Full skills matrix (click to expand)</b></summary>
+<summary><b>🔬 Full skills matrix</b></summary>
 <br/>
 
 | Area | Tools & techniques |
@@ -129,7 +148,6 @@ const prataap = {
 | **Applied AI** | LLM summarisation and tagging, OpenRouter, Anthropic Claude, prompt design with grounded, source-cited output |
 | **Quality** | Vitest, coverage thresholds, deterministic seeded tests, Playwright e2e smoke tests, Biome lint/format, strict typecheck |
 | **DevOps & security** | GitHub Actions (SHA-pinned), GitHub Pages, Netlify, Vercel, Dependabot, CodeQL, secret scanning, branch rulesets |
-| **Ways of working** | Trunk-based dev, small reviewable commits, issue-driven roadmaps, GitHub Projects, written specs before code |
 
 </details>
 
@@ -236,42 +254,23 @@ Hands-on data engineering: [dbt tutorial](https://github.com/PrataapMS/dbt-tutor
 
 ```mermaid
 timeline
-    title From big data to applied AI
-    2016 : Joined GitHub
+    title Always building
+    2016 : First commits
          : Java, Spring MVC, Hadoop MapReduce
-    2017 : Python & Django REST
-         : DynamoDB, SQL, TensorFlow
+    2017 : Python, Django REST, DynamoDB
+         : SQL and TensorFlow
     2018 : Deep learning experiments
-         : Druid streaming, RL, audio ML
-    2020 : Payments & B2B services
-         : Presto, Flask
+         : Audio ML, reinforcement learning, streaming
+    2020 : Payments and B2B services
+         : Distributed SQL with Presto
     2022 : Analytics engineering
          : dbt unit testing
     2024 : Data engineering with Terraform
          : Next.js web apps
-    2025 : Browser games & PWAs
-    2026 : LLM-powered tools
-         : Dip Lab, Reckon, Bhook
+    2025 : Browser games and PWAs
+    2026 : AI-powered products
+         : Dip Lab, Reckon, Bhook, BookmarkAI
 ```
-
-<!-- TODO: add your roles/companies to the timeline, e.g. "2019 : Software Engineer @ Company" -->
-
----
-
-## 💼 Experience
-
-<!-- TODO: replace the placeholders below with your real history (most recent first). -->
-
-| When | Role | Where | Highlights |
-|---|---|---|---|
-| TODO – Present | TODO: Title | TODO: Company | TODO: impact, e.g. "Built X, cut Y by Z%" |
-| TODO – TODO | TODO: Title | TODO: Company | TODO |
-| TODO – TODO | TODO: Title | TODO: Company | TODO |
-
-### 🏅 Certifications & recognition
-
-- TODO: Certification name, issuer, year ([verify](TODO-credential-url))
-- TODO: Certification name, issuer, year ([verify](TODO-credential-url))
 
 ---
 
@@ -287,15 +286,13 @@ timeline
 
 ---
 
-## 🤝 Let's work together
+## 🤝 Say hello
 
-- 💼 **Hiring?** I'm open to roles in software, data and applied-AI engineering. [Reach out on LinkedIn](https://www.linkedin.com/in/prataapms) or [email me](mailto:TODO-your-email@example.com).
-- 🧩 **Collaborating?** Issues and PRs are welcome on any public repo.
-- ☕ **Just curious?** Ask me about deterministic simulations, offline-first PWAs, or why your forecast app should publish its Brier score.
+I'm always up for a good conversation about system design, data pipelines, offline-first apps, or how to make an AI feature genuinely trustworthy. Find me on [LinkedIn](https://www.linkedin.com/in/prataapms) or [X](https://x.com/prataapms), or open an issue on any of my repos.
 
 <div align="center">
 
-<sub>⭐ If something here helped you, a star on the repo is the nicest thank-you.</sub>
+<sub>Thanks for stopping by. ⭐ a repo if something here was useful to you.</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a3e635,50:1e293b,100:0f172a&height=110&section=footer" width="100%" alt="" />
 
