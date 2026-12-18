@@ -56,7 +56,10 @@ I like simple, well-tested code that's easy for the next person to pick up. Outs
 
 <img src="https://streak-stats.demolab.com?user=PrataapMS&theme=github-dark-blue&hide_border=true&background=0D1117&ring=A3E635&fire=A3E635&currStreakLabel=A3E635" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PrataapMS&bg_color=0D1117&color=c9d1d9&line=A3E635&point=ffffff&area=true&area_color=A3E635&hide_border=true" width="100%" alt="Contribution graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PrataapMS/PrataapMS/output/contribution-graph-dark.svg" />
+  <img src="https://raw.githubusercontent.com/PrataapMS/PrataapMS/output/contribution-graph.svg" width="100%" alt="Contribution graph" />
+</picture>
 
 </div>
 
